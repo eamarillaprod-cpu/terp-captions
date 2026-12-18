@@ -1,19 +1,12 @@
-# Dependencies & frontend build
-node_modules/
-dist/
-dist-ssr/
-*.local
+# Rust build artifacts
+/target/
+**/*.rs.bk
 
 # Environment & secrets
 .env
 .env.*
 
-# Tauri & Rust build artifacts
-src-tauri/target/
-src-tauri/gen/
-
 # Logs & OS files
 *.log
-npm-debug.log*
 .DS_Store
 Thumbs.db
